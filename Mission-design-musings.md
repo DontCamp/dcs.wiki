@@ -7,6 +7,7 @@ This is a list of things that the author(s) find fun and unfun after a good amou
 * Static targets larger than the typical vehicle that are often configured in missions.  Large static targets make unguided munitions more fun to use, and vary the usable loadouts that can be carried.
 * Mission objectives with rewards in the form of airfields, fresh jets, munitions, fuel, territory, etc...
 * Multi-role and multi-sensor sorties.  During the course of a given sortie, we should have to employ most of the aircrafts features including air-to-air, air-to-ground, navigation, carrier landing, etc...
+* Flying *around* SAMs and AA rather than directly over them
 
 # Unfun
 * Flying the same mission over and over.
@@ -14,3 +15,5 @@ This is a list of things that the author(s) find fun and unfun after a good amou
 * Desolate, empty maps.  There should be friendly and hostile spawns that force us to use teamwork, our sensors, and Mk. 1 eyeballs.
 * Zerg rush amounts of enemy targets, such that even perfect execution can't get them all.
 * Groups of targets that are condensed in a very small space. Would be great to fly to the next target rather than circling one area for the entire sortie.
+* SAMs and AA clustered right on top of mission objectives rather than being spread out
+* Directly overflying SAMs and AA in aircraft without SEAD capabilities
