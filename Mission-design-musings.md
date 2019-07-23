@@ -8,6 +8,7 @@ This is a list of things that the author(s) find fun and unfun after a good amou
 * Mission objectives with rewards in the form of airfields, fresh jets, munitions, fuel, territory, etc...
 * Multi-role and multi-sensor sorties.  During the course of a given sortie, we should have to employ most of the aircrafts features including air-to-air, air-to-ground, navigation, carrier landing, etc...
 * Flying *around* SAMs and AA rather than directly over them
+* Trench runs
 
 # Unfun
 * Flying the same mission over and over.
