@@ -1,1 +1,1 @@
-a footer!
+![](https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/120/apple/198/foot_1f9b6.png)
